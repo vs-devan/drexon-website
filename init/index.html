@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drexon Industries — Intelligence at the Edge of India's Frontier</title>
+  <meta name="description" content="Drexon Industries builds autonomous sensing and battlefield operating systems for the modern defense environment — offline-first, AI-native, and built for Indian terrain.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Drexon Industries home">
+        <span class="nav__logo-name"><span class="nav__logo-d">D</span>REXON</span>
+        <span class="nav__logo-sub">INDUSTRIES</span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#products" class="nav__link">Products</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#technology" class="nav__link">Technology</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </div>
+      <a href="#contact" class="btn btn--outline nav__cta">Request Briefing</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <!-- Mobile overlay -->
+    <div class="nav__overlay" id="navOverlay">
+      <div class="nav__overlay-links">
+        <a href="#products" class="nav__overlay-link">Products</a>
+        <a href="#about" class="nav__overlay-link">About</a>
+        <a href="#technology" class="nav__overlay-link">Technology</a>
+        <a href="#contact" class="nav__overlay-link">Contact</a>
+        <a href="#contact" class="btn btn--filled nav__overlay-cta">Request Briefing</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <header class="hero" id="hero">
+      <!-- Topographic SVG Background -->
+      <svg class="hero__topo" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decorative topographic pattern">
+        <path d="M0 400 C200 350, 400 450, 600 380 S1000 420, 1200 370" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 300 C150 260, 350 340, 550 290 S850 330, 1200 280" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 500 C250 460, 450 540, 650 480 S950 520, 1200 470" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 200 C180 170, 380 230, 580 190 S880 220, 1200 180" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 600 C220 570, 420 630, 620 590 S920 620, 1200 580" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 150 C300 120, 500 180, 700 140 S1000 160, 1200 130" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 650 C280 620, 480 680, 680 640 S980 670, 1200 630" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+        <path d="M0 350 C160 320, 360 380, 560 340 S860 370, 1200 330" stroke="rgba(0,0,0,0.04)" stroke-width="1.5" fill="none"/>
+      </svg>
+      <div class="container hero__content">
+        <h1 class="hero__headline reveal">Intelligence at the Edge<br> of India's Frontier.</h1>
+        <p class="hero__sub reveal delay-1">Drexon Industries builds autonomous sensing and battlefield operating systems for the modern defense environment — offline-first, AI-native, and built for Indian terrain.</p>
+        <div class="hero__ctas reveal delay-2">
+          <a href="#vanguard" class="btn btn--filled">Explore Vanguard</a>
+          <a href="#nocx" class="btn btn--outline">Explore NOCX OS</a>
+        </div>
+      </div>
+      <hr class="hero__divider">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span class="ticker__content">AESA RADAR &middot; COUNTER-DRONE &middot; EDGE AI &middot; MESH NETWORKING &middot; OFFLINE-FIRST &middot; IIT MADRAS &middot; MADE IN INDIA &middot;&nbsp;</span>
+          <span class="ticker__content">AESA RADAR &middot; COUNTER-DRONE &middot; EDGE AI &middot; MESH NETWORKING &middot; OFFLINE-FIRST &middot; IIT MADRAS &middot; MADE IN INDIA &middot;&nbsp;</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mission Stats -->
+    <section class="stats" id="products">
+      <div class="container">
+        <div class="stats__grid reveal">
+          <div class="stats__card">
+            <h3 class="stats__title">X-Band AESA</h3>
+            <p class="stats__desc">Indigenous radar architecture</p>
+          </div>
+          <div class="stats__divider"></div>
+          <div class="stats__card">
+            <h3 class="stats__title">Offline-First</h3>
+            <p class="stats__desc">Zero cloud dependency in contested environments</p>
+          </div>
+          <div class="stats__divider"></div>
+          <div class="stats__card">
+            <h3 class="stats__title">IIT Madras</h3>
+            <p class="stats__desc">Born from India's premier research institution</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 01: Vanguard -->
+    <section class="product product--vanguard" id="vanguard">
+      <div class="container">
+        <div class="product__grid">
+          <div class="product__text reveal">
+            <span class="product__tag">PRODUCT 01</span>
+            <h2 class="product__title">Vanguard</h2>
+            <p class="product__subtitle">AESA Counter-Drone Radar System & High-Fidelity HIL Simulator</p>
+            <p class="product__body">Vanguard is an indigenous X-band AESA radar operating at 9.4–9.5 GHz, built around a 32-element digital beamforming array. It uses FMCW waveforms for high-resolution range-Doppler detection, enabling precise tracking of low-RCS, slow-moving targets such as commercial drones and micro-UAVs. The system features an IMM-Kalman tracker for robust multi-target engagement in cluttered environments. Paired with a high-fidelity hardware-in-the-loop simulator, Vanguard enables full system validation, waveform optimization, and operator training without live flight testing — accelerating development cycles and reducing cost.</p>
+            <div class="product__pills">
+              <span class="pill">FMCW</span>
+              <span class="pill">X-Band</span>
+              <span class="pill">32-Element DBF</span>
+              <span class="pill">Doppler Tracking</span>
+              <span class="pill">IMM-Kalman Tracker</span>
+              <span class="pill">HIL Simulation</span>
+              <span class="pill">Counter-UAS</span>
+            </div>
+            <a href="#contact" class="btn btn--text">Technical Deep Dive &rarr;</a>
+          </div>
+          <div class="product__visual reveal delay-1">
+            <!-- Vanguard Radar SVG -->
+            <svg class="radar-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vanguard AESA radar diagram showing phased array and tracking visualization">
+              <!-- Background -->
+              <rect width="500" height="500" fill="none"/>
+              <!-- Range rings -->
+              <circle cx="250" cy="250" r="80" stroke="rgba(0,0,0,0.08)" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+              <circle cx="250" cy="250" r="130" stroke="rgba(0,0,0,0.08)" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+              <circle cx="250" cy="250" r="180" stroke="rgba(0,0,0,0.08)" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+              <circle cx="250" cy="250" r="220" stroke="rgba(0,0,0,0.06)" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+              <!-- Crosshairs -->
+              <line x1="250" y1="30" x2="250" y2="470" stroke="rgba(0,0,0,0.05)" stroke-width="0.5"/>
+              <line x1="30" y1="250" x2="470" y2="250" stroke="rgba(0,0,0,0.05)" stroke-width="0.5"/>
+              <!-- Sweep arc -->
+              <g class="radar-sweep">
+                <path d="M250 250 L250 30 A220 220 0 0 1 405 105 Z" fill="url(#sweepGrad)" opacity="0.6"/>
+              </g>
+              <defs>
+                <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#C8A96E" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#C8A96E" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <!-- Phased array grid (6x6) -->
+              <g class="radar-array">
+                <circle cx="220" cy="220" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="232" cy="220" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="244" cy="220" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="256" cy="220" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="268" cy="220" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="280" cy="220" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="220" cy="232" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="232" cy="232" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="244" cy="232" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="256" cy="232" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="268" cy="232" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="280" cy="232" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="220" cy="244" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="232" cy="244" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="244" cy="244" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="256" cy="244" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="268" cy="244" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="280" cy="244" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="220" cy="256" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="232" cy="256" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="244" cy="256" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="256" cy="256" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="268" cy="256" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="280" cy="256" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="220" cy="268" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="232" cy="268" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="244" cy="268" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="256" cy="268" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="268" cy="268" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="280" cy="268" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="220" cy="280" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="232" cy="280" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="244" cy="280" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="256" cy="280" r="3" fill="#1A1A1A" opacity="0.3"/>
+                <circle cx="268" cy="280" r="3" fill="#1A1A1A" opacity="0.3"/><circle cx="280" cy="280" r="3" fill="#1A1A1A" opacity="0.3"/>
+              </g>
+              <!-- Target blips -->
+              <g class="radar-blip radar-blip--1">
+                <circle cx="320" cy="140" r="5" fill="#C8A96E"/>
+                <circle cx="320" cy="140" r="12" stroke="#C8A96E" stroke-width="1" fill="none" opacity="0.5"/>
+              </g>
+              <g class="radar-blip radar-blip--2">
+                <circle cx="160" cy="180" r="4" fill="#C8A96E"/>
+                <circle cx="160" cy="180" r="10" stroke="#C8A96E" stroke-width="1" fill="none" opacity="0.5"/>
+              </g>
+              <g class="radar-blip radar-blip--3">
+                <circle cx="350" cy="310" r="4.5" fill="#C8A96E"/>
+                <circle cx="350" cy="310" r="11" stroke="#C8A96E" stroke-width="1" fill="none" opacity="0.5"/>
+              </g>
+              <!-- Range labels -->
+              <text x="255" y="175" font-family="DM Mono, monospace" font-size="9" fill="rgba(0,0,0,0.25)">5 km</text>
+              <text x="255" y="125" font-family="DM Mono, monospace" font-size="9" fill="rgba(0,0,0,0.25)">10 km</text>
+              <text x="255" y="75" font-family="DM Mono, monospace" font-size="9" fill="rgba(0,0,0,0.2)">15 km</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 02: NOCX OS -->
+    <section class="product product--nocx" id="nocx">
+      <div class="container">
+        <div class="product__grid product__grid--reverse">
+          <div class="product__text reveal">
+            <span class="product__tag">PRODUCT 02</span>
+            <h2 class="product__title">NOCX OS</h2>
+            <p class="product__subtitle">The Battlefield Operating System</p>
+            <p class="product__body">NOCX is an offline-first battlefield operating system designed to connect heterogeneous defence assets — sensors, drones, towers, vehicles, and soldier systems — into a single, intelligent operational fabric, even in contested, denied, or disconnected environments. Unlike cloud-dependent C2 systems, NOCX is engineered to operate fully at the edge, with autonomous decision support, real-time coordination, and zero reliance on constant internet or satellite links. The core of the platform is a distributed, service-oriented system that maintains a unified battlespace graph mapping assets, threats, zones, authorities, and timelines.</p>
+            <div class="product__pills">
+              <span class="pill">OFFLINE-FIRST</span>
+              <span class="pill">MANET MESH</span>
+              <span class="pill">DUAL-KEY LETHAL AUTH</span>
+              <span class="pill">7-LAYER SECURITY</span>
+              <span class="pill">HARDWARE-AGNOSTIC</span>
+              <span class="pill">SCALABLE</span>
+            </div>
+            <a href="#contact" class="btn btn--text">Request Briefing &rarr;</a>
+          </div>
+          <div class="product__visual reveal delay-1">
+            <!-- NOCX Architecture Stack SVG -->
+            <svg class="stack-svg" viewBox="0 0 480 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NOCX OS five-layer architecture diagram">
+              <!-- Layer 5: Command & Control -->
+              <rect x="40" y="20" width="400" height="72" rx="8" fill="#F8F8F6" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+              <text x="240" y="48" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1A1A1A">Command &amp; Control</text>
+              <text x="240" y="68" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#6B6B6B">Role-based dashboards, dual-key authorization, audit trail</text>
+              <!-- Connector -->
+              <line x1="240" y1="92" x2="240" y2="116" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <!-- Layer 4: Tactical Networking -->
+              <rect x="40" y="116" width="400" height="72" rx="8" fill="#F8F8F6" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+              <text x="240" y="144" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1A1A1A">Tactical Networking</text>
+              <text x="240" y="164" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#6B6B6B">MANET/mesh, AES-256, adaptive comms</text>
+              <!-- Connector -->
+              <line x1="240" y1="188" x2="240" y2="212" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <!-- Layer 3: NOCX OS Core (highlighted) -->
+              <rect x="40" y="212" width="400" height="80" rx="8" fill="#FFFBF2" stroke="#C8A96E" stroke-width="2"/>
+              <text x="240" y="242" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1A1A1A">NOCX OS Core</text>
+              <text x="240" y="264" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#6B6B6B">Distributed battlespace graph, secure APIs</text>
+              <text x="240" y="280" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#6B6B6B">Offline-native data bus &amp; event engine</text>
+              <!-- Connector -->
+              <line x1="240" y1="292" x2="240" y2="316" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <!-- Layer 2: Edge Compute & AI -->
+              <rect x="40" y="316" width="400" height="72" rx="8" fill="#F8F8F6" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+              <text x="240" y="344" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1A1A1A">Edge Compute &amp; AI Layer</text>
+              <text x="240" y="364" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#6B6B6B">Real-time fusion, threat scoring, autonomous tasking</text>
+              <!-- Connector -->
+              <line x1="240" y1="388" x2="240" y2="412" stroke="rgba(0,0,0,0.12)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <!-- Layer 1: Hardware & Sensor -->
+              <rect x="40" y="412" width="400" height="72" rx="8" fill="#F8F8F6" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+              <text x="240" y="440" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1A1A1A">Hardware &amp; Sensor Layer</text>
+              <text x="240" y="460" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#6B6B6B">EO/IR/Thermal, GSR, UAV feeds</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Philosophy (Dark Section) -->
+    <section class="tech" id="technology">
+      <div class="container">
+        <h2 class="tech__headline reveal">Built for the Worst Case.<br>Designed for India.</h2>
+        <div class="tech__grid">
+          <div class="tech__card reveal delay-1">
+            <h3 class="tech__card-title">Edge-Native</h3>
+            <p class="tech__card-desc">All intelligence generated locally. No cloud. No single point of failure.</p>
+          </div>
+          <div class="tech__card reveal delay-2">
+            <h3 class="tech__card-title">Hardware-Agnostic</h3>
+            <p class="tech__card-desc">Plug-and-play sensor nodes. Legacy systems onboarded without vendor lock-in.</p>
+          </div>
+          <div class="tech__card reveal delay-3">
+            <h3 class="tech__card-title">Doctrine-Aligned</h3>
+            <p class="tech__card-desc">Role-based authority, dual-key lethal authorization, cryptographically signed audit trails.</p>
+          </div>
+          <div class="tech__card reveal delay-4">
+            <h3 class="tech__card-title">Made in India</h3>
+            <p class="tech__card-desc">Designed for Indian terrain, Indian operational doctrine, and Indian procurement realities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__content reveal">
+          <h2 class="about__headline">Drexon Industries</h2>
+          <p class="about__body">Founded at IIT Madras, Drexon Industries is building India's indigenous defense-technology stack from first principles. We believe that sovereign defense capability cannot depend on imported black-box systems — it must be designed, built, and understood end-to-end by Indian engineers. Our team combines deep expertise in radar systems engineering, embedded AI, distributed systems, and tactical communications to deliver products that are purpose-built for Indian terrain, Indian operational doctrine, and Indian procurement realities. From the AESA radar architecture in Vanguard to the offline-first battlefield OS in NOCX, every system we build is designed to operate autonomously at the edge — where connectivity is denied, conditions are contested, and failure is not an option.</p>
+          <div class="about__founder">
+            <div class="about__founder-avatar"></div>
+            <div class="about__founder-info">
+              <p class="about__founder-name">[Founder name, IIT Madras]</p>
+              <p class="about__founder-role">Founder & CEO, Drexon Industries</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__content reveal">
+          <h2 class="contact__headline">Ready to See It in the Field?</h2>
+          <p class="contact__sub">Schedule a technical briefing with the Drexon team.</p>
+          <form class="contact__form" id="contactForm">
+            <div class="contact__form-row">
+              <input type="email" class="contact__input" id="contactEmail" placeholder="your@email.com" required aria-label="Email address">
+              <button type="submit" class="btn btn--filled contact__btn">Request Briefing</button>
+            </div>
+            <p class="contact__error" id="contactError" role="alert"></p>
+            <p class="contact__success" id="contactSuccess" role="status"></p>
+          </form>
+          <p class="contact__secondary">Or reach us directly at <a href="mailto:contact@drexonindustries.in">contact@drexonindustries.in</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="footer__logo" aria-label="Drexon Industries home">
+        <span class="nav__logo-name"><span class="nav__logo-d">D</span>REXON</span>
+        <span class="nav__logo-sub">INDUSTRIES</span>
+      </a>
+      <div class="footer__links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#technology">Technology</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer__copy">&copy; 2025 Drexon Industries Pvt. Ltd. &middot; IIT Madras &middot; Made in India</p>
+    </div>
+  </footer>
+
+</body>
+</html>
