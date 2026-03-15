@@ -36,8 +36,8 @@ export default function Team() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
+            className="font-mono"
             style={{
-              fontFamily: "DM Mono, monospace",
               fontSize: "12px",
               letterSpacing: "2.5px",
               color: "#c8a96e", // Keep the gold accent
@@ -51,8 +51,8 @@ export default function Team() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.1 }}
+            className="font-display"
             style={{
-              fontFamily: "'Instrument Serif', serif",
               fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)",
               color: "#080a0d",
               fontWeight: 400,
@@ -120,7 +120,7 @@ export default function Team() {
 
               {/* Text Info */}
               <div>
-                <h3 style={{
+                <h3 className="font-display" style={{
                   fontSize: "1.1rem",
                   color: "#080a0d",
                   marginBottom: 6,
@@ -129,8 +129,7 @@ export default function Team() {
                 }}>
                   {member.name}
                 </h3>
-                <p style={{
-                  fontFamily: "DM Mono, monospace",
+                <p className="font-mono" style={{
                   fontSize: "11px",
                   color: "#c8a96e",
                   letterSpacing: "0.5px",
@@ -146,7 +145,7 @@ export default function Team() {
                   background: "rgba(0,0,0,0.15)",
                   marginBottom: 16
                 }} />
-                <p style={{
+                <p className="font-body" style={{
                   fontSize: "0.92rem",
                   color: "rgba(0,0,0,0.6)",
                   lineHeight: 1.65
@@ -175,8 +174,7 @@ export default function Team() {
             borderRadius: "100px",
             textAlign: "center"
           }}>
-            <p style={{
-              fontFamily: "DM Mono, monospace",
+            <p className="font-mono" style={{
               fontSize: "12px",
               letterSpacing: "1px",
               color: "rgba(0,0,0,0.6)",

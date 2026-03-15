@@ -12,10 +12,11 @@ export default {
         darkbg: '#111820',
       },
       fontFamily: {
-        display: ['Orbitron', 'sans-serif'],
-        body: ['Inter', 'sans-serif'],
+        hero: ['Monument Extended', 'sans-serif'],
+        display: ['Founders Grotesk', 'sans-serif'],
+        body: ['Söhne', 'sans-serif'],
         serif: ['Instrument Serif', 'serif'],
-        mono: ['DM Mono', 'monospace'],
+        mono: ['IBM Plex Mono', 'monospace'],
         logo: ['Orbitron', 'sans-serif'],
       },
       maxWidth: {

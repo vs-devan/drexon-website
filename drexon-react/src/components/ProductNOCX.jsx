@@ -1,5 +1,7 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import nocsImage from '../assets/NOCS.png';
 
 const capabilities = [
   {
@@ -196,9 +198,17 @@ export default function ProductNOCX() {
   return (
     <section
       ref={containerRef}
-      className="py-[160px] bg-[#080a0d] border-b border-white/10 relative overflow-hidden"
+      className="relative min-h-screen py-[160px] flex items-center overflow-hidden"
       id="nocx"
+      style={{
+        backgroundImage: `url(${nocsImage})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundAttachment: "fixed",
+      }}
     >
+      {/* Dark overlay to make text highly legible */}
+      <div className="absolute inset-0 bg-black/85 transition-opacity" />
       {/* Background ambient glow matching the dark command center vibe */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#C8A96E]/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -233,7 +243,7 @@ export default function ProductNOCX() {
               transition={{ delay: 0.1 }}
               className="font-display text-[clamp(40px,6.5vw,72px)] leading-none tracking-[-0.02em] text-white mb-6"
             >
-              NOCX OS
+              NOCX
             </motion.h2>
 
             <motion.p
@@ -251,37 +261,26 @@ export default function ProductNOCX() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ delay: 0.3 }}
-              className="text-[16px] leading-[1.8] text-[#aaaaaa] mb-12 text-justify"
+              className="text-[16px] leading-[1.8] text-[#aaaaaa] mb-12"
             >
-              NOCX seamlessly unites heterogeneous defense assets into an intelligent, unbreakable operational fabric. Engineered to thrive at the tactical edge, it delivers autonomous decision support and real-time swarm coordination, operating with absolute independence from centralized cloud infrastructure.
+              The multi-domain command platform that turns a network of Vanguard towers into a unified national surveillance architecture. Every domain. One sovereign picture. Zero cloud dependency.
             </motion.p>
 
-            {/* Dynamic Capabilities replacing Pills */}
-            <div className="flex flex-col gap-8 mb-12">
-              {capabilities.map((cap, idx) => (
-                <motion.div
-                  key={idx}
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: false, margin: "-15% 0px -15% 0px" }}
-                  transition={{ duration: 0.5, ease: "easeOut", delay: idx * 0.1 }}
-                  className="pl-5 border-l border-[#C8A96E]/50"
-                >
-                  <h3 className="text-lg font-semibold text-white mb-1">{cap.title}</h3>
-                  <p className="text-[14px] leading-relaxed text-[#888]">{cap.desc}</p>
-                </motion.div>
-              ))}
-            </div>
-
-            <motion.a
+            <motion.div
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              href="#contact"
-              className="text-[15px] font-medium text-white hover:text-[#C8A96E] transition-colors inline-flex items-center gap-2"
             >
-              Learn about Edge Autonomy →
-            </motion.a>
+              <Link
+                to="/nocx"
+                className="inline-flex items-center gap-2 mt-4 px-8 py-4 bg-[#C8A96E] text-[#080a0d] text-sm font-bold tracking-wide rounded hover:bg-white transition-colors"
+              >
+                Explore NOCX
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </Link>
+            </motion.div>
           </div>
         </div>
       </div>

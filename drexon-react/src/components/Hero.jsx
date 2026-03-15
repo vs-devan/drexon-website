@@ -303,7 +303,7 @@ export default function Hero() {
         </motion.div>
 
         <motion.h1
-          className="font-display leading-[1.1] tracking-tight text-center md:whitespace-nowrap"
+          className="font-hero leading-[1.1] tracking-tight text-center md:whitespace-nowrap"
           style={{
             fontSize: "clamp(1.6rem, 5vw, 3rem)",
             color: "#ffffff",

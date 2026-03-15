@@ -40,8 +40,8 @@ export default function Blog() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
+            className="font-mono"
             style={{
-              fontFamily: "DM Mono, monospace",
               fontSize: "12px",
               letterSpacing: "2.5px",
               color: "rgba(200,169,110,0.8)",
@@ -55,8 +55,8 @@ export default function Blog() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.1 }}
+            className="font-display"
             style={{
-              fontFamily: "'Instrument Serif', serif",
               fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)",
               color: "#ffffff",
               fontWeight: 400,
@@ -108,8 +108,7 @@ export default function Blog() {
             >
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <span style={{
-                    fontFamily: "DM Mono, monospace",
+                  <span className="font-mono" style={{
                     fontSize: "11px",
                     color: "rgba(200,169,110,0.9)",
                     letterSpacing: "1px",
@@ -120,15 +119,14 @@ export default function Blog() {
                   }}>
                     {article.tag}
                   </span>
-                  <span style={{
-                    fontFamily: "DM Mono, monospace",
+                  <span className="font-mono" style={{
                     fontSize: "12px",
                     color: "rgba(255,255,255,0.4)"
                   }}>
                     {article.date}
                   </span>
                 </div>
-                <h3 style={{
+                <h3 className="font-display" style={{
                   fontSize: "1.25rem",
                   color: "#ffffff",
                   marginBottom: 10,
@@ -137,7 +135,7 @@ export default function Blog() {
                 }}>
                   {article.title}
                 </h3>
-                <p style={{
+                <p className="font-body" style={{
                   fontSize: "1.05rem",
                   color: "rgba(255,255,255,0.6)",
                   lineHeight: 1.6,
@@ -148,7 +146,7 @@ export default function Blog() {
               </div>
 
               <div className="mt-8 flex items-center gap-2">
-                <span style={{
+                <span className="font-mono" style={{
                   fontSize: "12px",
                   color: "#ffffff",
                   fontWeight: 500,
@@ -173,8 +171,7 @@ export default function Blog() {
           transition={{ duration: 1, delay: 0.3 }}
           className="border-t border-white/10 pt-16 text-center"
         >
-          <p style={{
-            fontFamily: "DM Mono, monospace",
+          <p className="font-mono" style={{
             fontSize: "14px",
             letterSpacing: "1px",
             color: "rgba(255,255,255,0.4)",

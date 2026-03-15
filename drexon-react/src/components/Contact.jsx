@@ -35,9 +35,11 @@ export default function Contact() {
       <div className="w-full max-w-[1200px] mx-auto px-6">
         <div ref={contentRef} className="reveal">
           <h2 className="font-display text-[clamp(1.75rem,3.5vw,2.75rem)] mb-4 leading-[1.15]">
-            Ready to See It in the Field?
+            See Vanguard Operate in the Field.
           </h2>
-          <p className="text-lg text-[#6B6B6B] mb-10">Schedule a technical briefing with the Drexon team.</p>
+          <p className="text-lg text-[#6B6B6B] mb-10 max-w-[700px] mx-auto text-balance">
+            Request a live demonstration at a border terrain of your choice. Full operational conditions. Independent evaluation available.
+          </p>
 
           <form onSubmit={handleSubmit} className="max-w-[520px] mx-auto mb-6" noValidate>
             <div className="flex gap-3 flex-wrap sm:flex-nowrap">
@@ -53,7 +55,7 @@ export default function Contact() {
                 type="submit"
                 className="shrink-0 w-full sm:w-auto px-7 py-3 bg-[#1A1A1A] text-[#F8F8F6] border-[1.5px] border-[#1A1A1A] rounded text-sm font-medium hover:bg-[#333] hover:border-[#333] transition-all"
               >
-                Request Briefing
+                Request Field Demonstration
               </button>
             </div>
             {error && <p className="text-[13px] text-[#c0392b] mt-2 text-left" role="alert">{error}</p>}

@@ -6,8 +6,8 @@ export default function Footer() {
     {
       heading: "Products",
       links: [
-        { label: "Vanguard Radar", href: "#vanguard" },
-        { label: "NOCX OS", href: "#nocx" },
+        { label: "Vanguard", href: "#vanguard" },
+        { label: "NOCX", href: "#nocx" },
       ],
     },
     {
@@ -33,65 +33,18 @@ export default function Footer() {
     <footer style={{ background: "#080a0d", borderTop: "1px solid rgba(255,255,255,0.07)" }}>
 
       {/* ─── CTA BAND ──────────────────────────────────── */}
-      <div style={{ borderBottom: "1px solid rgba(255,255,255,0.07)", padding: "56px 0" }}>
-        <div className="w-full max-w-[1200px] mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div>
-            <p style={{
-              fontFamily: "DM Mono, monospace",
-              fontSize: "11px",
-              letterSpacing: "3.5px",
-              color: "rgba(200,169,110,0.7)",
-              textTransform: "uppercase",
-              marginBottom: 12,
-            }}>
-              Ready to deploy
-            </p>
-            <h4
-              className="font-display md:whitespace-nowrap"
-              style={{
-                fontSize: "clamp(1.5rem, 1.5vw, 2.6rem)",
-                color: "#ffffff",
-                lineHeight: 1.12
-              }}
-            >
-              See Drexon Systems in the Field.
-            </h4>
-          </div>
-
-          <a
-            href="#contact"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 9,
-              padding: "12px 26px",
-              background: "transparent",
-              color: "#ffffff",
-              fontFamily: "inherit",
-              fontSize: "14px",
-              fontWeight: 500,
-              letterSpacing: "0.3px",
-              border: "1.5px solid rgba(255,255,255,0.22)",
-              borderRadius: 3,
-              textDecoration: "none",
-              whiteSpace: "nowrap",
-              flexShrink: 0,
-              transition: "border-color 0.2s, color 0.2s",
-            }}
-            onMouseEnter={e => {
-              e.currentTarget.style.borderColor = "#c8a96e";
-              e.currentTarget.style.color = "#c8a96e";
-            }}
-            onMouseLeave={e => {
-              e.currentTarget.style.borderColor = "rgba(255,255,255,0.22)";
-              e.currentTarget.style.color = "#ffffff";
-            }}
-          >
-            Request Briefing
-            <svg width="11" height="11" viewBox="0 0 12 12" fill="none">
-              <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </a>
+      <div style={{ borderBottom: "1px solid rgba(255,255,255,0.07)", padding: "32px 0" }}>
+        <div className="w-full max-w-[1200px] mx-auto px-5 sm:px-8 text-center sm:text-left">
+          <p style={{
+            fontFamily: "IBM Plex Mono, var(--font-mono, monospace)",
+            fontSize: "13px",
+            letterSpacing: "1px",
+            color: "#ffffff",
+            textTransform: "uppercase",
+            margin: 0,
+          }}>
+            <span style={{ color: "#c8a96e", marginRight: "8px" }}>SOVEREIGN DEFENCE TECHNOLOGY —</span> Built in India. Operated at the edge.
+          </p>
         </div>
       </div>
 
@@ -106,22 +59,14 @@ export default function Footer() {
 
             {/* Brand */}
             <div>
-              <a href="#" className="inline-block mb-5" aria-label="Drexon Industries">
-                <img
-                  src={Drexon}
-                  alt="Drexon"
-                  style={{ height: 180, width: "auto", marginTop: -20, filter: "brightness(0) invert(1)" }}
-                />
-              </a>
               <p style={{
                 fontSize: "14px",
-                color: "rgba(255,255,255,0.35)",
+                color: "rgba(255,255,255,0.45)",
                 lineHeight: 1.75,
-                maxWidth: 260,
+                maxWidth: 290,
                 marginBottom: 24,
               }}>
-                Autonomous sensing and battlefield operating systems.
-                Offline-first. AI-native. Built for Indian terrain.
+                The sovereign defence technology stack India has been waiting to build. Autonomous surveillance. Multi-domain command. Zero foreign dependency.
               </p>
               <div className="flex flex-wrap gap-2">
                 {["IIT Madras", "Made in India", "DPIIT Recognised"].map(badge => (
@@ -226,7 +171,7 @@ export default function Footer() {
       </div>
 
       {/* ─── LARGE BRANDING ────────────────────────────── */}
-      <div className="w-full overflow-hidden flex justify-center items-end">
+      <div className="w-full overflow-hidden flex justify-center items-end" style={{ paddingTop: "80px" }}>
         <h1 style={{
           fontSize: "clamp(6rem, 17.5vw, 24rem)",
           fontWeight: 800,
