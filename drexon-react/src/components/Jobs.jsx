@@ -53,12 +53,7 @@ export default function Jobs() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
             style={{
-              fontFamily: "DM Mono, monospace",
-              fontSize: "11px",
-              letterSpacing: "2.5px",
               color: "rgba(200,169,110,0.8)",
-              textTransform: "uppercase",
-              marginBottom: 16,
             }}>
             Careers
           </motion.p>
@@ -67,8 +62,8 @@ export default function Jobs() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.1 }}
+            className="font-display"
             style={{
-              fontFamily: "'Instrument Serif', serif",
               fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)",
               color: "#ffffff",
               fontWeight: 400,
@@ -92,8 +87,8 @@ export default function Jobs() {
             <button
               key={f}
               onClick={() => setFilter(f)}
+              className="font-mono"
               style={{
-                fontFamily: "DM Mono, monospace",
                 fontSize: "12px",
                 letterSpacing: "0.5px",
                 background: filter === f ? "rgba(255,255,255,0.1)" : "transparent",
@@ -154,30 +149,30 @@ export default function Jobs() {
 
                   {/* Title & Team */}
                   <div>
-                    <h3 style={{ fontSize: "1.15rem", color: "#ffffff", marginBottom: 6, fontWeight: 500, lineHeight: 1.25 }}>
+                    <h3 className="font-display" style={{ fontSize: "1.15rem", color: "#ffffff", marginBottom: 6, fontWeight: 500, lineHeight: 1.25 }}>
                       {job.title}
                     </h3>
-                    <span style={{ fontFamily: "DM Mono, monospace", fontSize: "11px", color: "rgba(200,169,110,0.8)" }}>
+                    <span className="font-mono" style={{ fontSize: "11px", color: "rgba(200,169,110,0.8)" }}>
                       {job.team}
                     </span>
                   </div>
 
                   {/* What you'll build */}
                   <div>
-                    <h4 style={{ fontSize: "11px", color: "rgba(255,255,255,0.4)", textTransform: "uppercase", letterSpacing: "1px", marginBottom: 8 }}>
+                    <h4 className="font-mono" style={{ fontSize: "11px", color: "rgba(255,255,255,0.4)", textTransform: "uppercase", letterSpacing: "1px", marginBottom: 8 }}>
                       What you'll build
                     </h4>
-                    <p style={{ fontWeight: 250, fontSize: "0.95rem", color: "rgba(255,255,255,0.7)", lineHeight: 1.5 }}>
+                    <p className="font-body" style={{ fontWeight: 250, fontSize: "0.95rem", color: "rgba(255,255,255,0.7)", lineHeight: 1.5 }}>
                       {job.build}
                     </p>
                   </div>
 
                   {/* What we need */}
                   <div>
-                    <h4 style={{ fontSize: "11px", color: "rgba(255,255,255,0.4)", textTransform: "uppercase", letterSpacing: "1px", marginBottom: 8 }}>
+                    <h4 className="font-mono" style={{ fontSize: "11px", color: "rgba(255,255,255,0.4)", textTransform: "uppercase", letterSpacing: "1px", marginBottom: 8 }}>
                       What we need
                     </h4>
-                    <p style={{ fontWeight: 250, fontSize: "0.95rem", color: "rgba(255,255,255,0.7)", lineHeight: 1.5 }}>
+                    <p className="font-body" style={{ fontWeight: 250, fontSize: "0.95rem", color: "rgba(255,255,255,0.7)", lineHeight: 1.5 }}>
                       {job.need}
                     </p>
                   </div>
@@ -224,8 +219,7 @@ export default function Jobs() {
           }}>
             No open role? We still want to hear from you.
           </p>
-          <p style={{
-            fontFamily: "DM Mono, monospace",
+          <p className="font-mono" style={{
             fontSize: "14px",
             letterSpacing: "1px",
             color: "rgba(200,169,110,0.8)",

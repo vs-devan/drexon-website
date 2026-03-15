@@ -1,21 +1,8 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import radarImage from '../assets/radar.jpeg';
 
-const capabilities = [
-  {
-    title: "High-Resolution Tracking",
-    desc: "Uses FMCW waveforms for high-resolution range-Doppler detection, tracking low-RCS, slow-moving targets."
-  },
-  {
-    title: "Multi-Target Engagement",
-    desc: "The system features an IMM-Kalman tracker for robust tracking in highly cluttered environments."
-  },
-  {
-    title: "HIL Simulation",
-    desc: "Paired with a high-fidelity hardware-in-the-loop simulator for full system validation and waveform optimization."
-  }
-];
 
 const RadarScannerSVG = () => {
   return (
@@ -176,7 +163,7 @@ export default function ProductVanguard() {
               transition={{ delay: 0.2 }}
               className="text-xl font-medium text-white/90 mb-6"
             >
-              AESA Counter-Drone Radar System &amp; High-Fidelity HIL Simulator.
+              Autonomous AI-Powered Border Surveillance Tower.
             </motion.p>
 
             <motion.p
@@ -184,37 +171,26 @@ export default function ProductVanguard() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ delay: 0.3 }}
-              className="text-[17px] leading-[1.8] text-[#cccccc] mb-12 max-w-[600px] text-justify"
+              className="text-[17px] leading-[1.8] text-[#cccccc] mb-12 max-w-[600px]"
             >
-              Vanguard is an indigenous X-band AESA radar operating at 9.4–9.5 GHz, anchored by a state-of-the-art 32-element digital beamforming array. It elevates tactical awareness, empowering critical command decisions with unprecedented precision, even against the most elusive and low-profile threats.
+              India's first autonomous AI-powered border surveillance tower - detecting, classifying, and alerting without human intervention. One operator. Fifty towers. Around the clock.
             </motion.p>
 
-            {/* Capabilities List */}
-            <div className="flex flex-col gap-8">
-              {capabilities.map((cap, idx) => (
-                <motion.div
-                  key={idx}
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: false, margin: "-15% 0px -15% 0px" }}
-                  transition={{ duration: 0.5, ease: "easeOut", delay: idx * 0.1 }}
-                  className="pl-5 border-l border-[#C8A96E]/50"
-                >
-                  <h3 className="text-lg font-semibold text-white mb-1">{cap.title}</h3>
-                  <p className="text-[14px] leading-relaxed text-[#888]">{cap.desc}</p>
-                </motion.div>
-              ))}
-            </div>
-
-            <motion.a
+            <motion.div
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              href="#contact"
-              className="inline-flex items-center mt-12 px-8 py-4 bg-[#C8A96E] text-[#080a0d] text-sm font-bold tracking-wide rounded hover:bg-white transition-colors"
             >
-              Request Technical Deep Dive
-            </motion.a>
+              <Link
+                to="/vanguard"
+                className="inline-flex items-center gap-2 mt-4 px-8 py-4 bg-[#C8A96E] text-[#080a0d] text-sm font-bold tracking-wide rounded hover:bg-white transition-colors"
+              >
+                Explore Vanguard
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </Link>
+            </motion.div>
           </div>
 
           {/* Radar Animation - Right side */}

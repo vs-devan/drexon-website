@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from 'react'
 
 const stats = [
-  { title: 'X-Band AESA', desc: 'Indigenous radar architecture' },
-  { title: 'Offline-First', desc: 'Zero cloud dependency in contested environments' },
-  { title: 'IIT Madras', desc: "Born from India's premier research institution" },
+  { title: 'India-Built', desc: 'Founded at IIT Madras by engineers who believe true defence capability must be designed and built in India.' },
+  { title: 'Sovereign Intelligence', desc: 'AI that runs on Indian hardware, in Indian jurisdiction, without ever touching a foreign server.' },
+  { title: 'Reliable at the Edge', desc: "Systems designed for the realities of Indian terrain, Indian operations, and Indian threat environments." },
 ]
 
 export default function Stats() {
@@ -30,7 +30,7 @@ export default function Stats() {
           {stats.map((s, i) => (
             <React.Fragment key={s.title}>
               <div className="text-center py-6 px-4 md:px-8 flex flex-col justify-start pt-8">
-                <h3 className="font-display text-[28px] mb-2">{s.title}</h3>
+                <h3 className="font-display text-[28px] mb-2 whitespace-nowrap">{s.title}</h3>
                 <p className="text-base text-[#6B6B6B] leading-[1.5]">{s.desc}</p>
               </div>
               {i < stats.length - 1 && (
